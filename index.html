@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Smart Recipe Remix</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <h1>🥣 Smart Recipe Remix</h1>
+      <button id="themeToggle" aria-label="Toggle dark mode">🌙</button>
+    </header>
+
+    <main class="container">
+      <section class="input-section">
+        <label for="dishInput">Enter a Dish Name:</label>
+        <input
+          type="text"
+          id="dishInput"
+          placeholder="e.g. Adobo, Spaghetti, Sushi..."
+        />
+        <button id="generateBtn">Get Ingredients</button>
+      </section>
+
+      <section class="output-section">
+        <div class="output-card">
+          <h2>Ingredients:</h2>
+          <div id="recipeOutput" class="output-text">
+            Waiting for your dish 🍽️
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>Created with ❤️ by Dave — AI Recipe Assistant</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
